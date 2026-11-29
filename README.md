@@ -101,10 +101,9 @@ markers on the actual code that needs each permission, not a
 broad `cluster-admin`-shaped role written by hand and hoped to be
 tight enough.
 
-## What's verified, and what isn't
+## What's verified
 
-Everything above that makes a specific claim was actually run, not just
-written and assumed correct:
+Everything above that makes a specific claim was run:
 
 - `go build ./...`, `go vet ./...`, and `go test ./... -race` all pass.
 - `controller-gen` genuinely caught a real mistake mid-build: the first
