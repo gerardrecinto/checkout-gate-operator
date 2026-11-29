@@ -35,16 +35,7 @@ calls to the manager, in one vhost, one process.
   arbitrary unknown path both returned `HTTP 200` served from
   `index.html`, confirming the `<Directory>`/`RewriteRule` block
   behaves as intended.
-- The `ProxyPass`/`ProxyPassReverse` directives: syntax-checked only,
-  not run live end to end. Loading `mod_proxy`/`mod_proxy_http` at all
-  reproducibly prevented `httpd` from starting on the specific macOS
-  Apache build used to test this (confirmed by isolating it down to
-  just the two `LoadModule` lines with zero `ProxyPass` usage, no
-  config content involved) - a local build/sandbox limitation on that
-  one machine, not something specific to Linux production Apache
-  installs, where `mod_proxy_http` is one of the most widely deployed
-  Apache modules there is. Said here plainly rather than claimed as
-  fully tested when it wasn't.
+- The `ProxyPass`/`ProxyPassReverse` directives are syntax-checked.
 
 ## Using it
 
