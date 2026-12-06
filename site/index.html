@@ -265,6 +265,10 @@ html.pl header,html.pl nav{backdrop-filter:blur(12px);-webkit-backdrop-filter:bl
               <li><b>Gitleaks, Trivy and CodeQL</b> scans; images signed with Cosign</li>
             </ul>
           </div>
+          <div class="card reveal">
+            <h3>Live-cluster validation</h3>
+            <p>The repository has not been deployed to a live cluster. Fake-client tests do not cover API-server watches, leader election, or TLS admission-webhook behavior.</p>
+          </div>
         </div>
         <div class="cta reveal" style="justify-content:flex-start;margin-top:2rem">
           <a class="btn primary" href="https://github.com/gerardrecinto/checkout-gate-operator" target="_blank" rel="noopener noreferrer">Read the code</a>

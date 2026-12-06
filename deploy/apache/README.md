@@ -35,7 +35,8 @@ calls to the manager, in one vhost, one process.
   arbitrary unknown path both returned `HTTP 200` served from
   `index.html`, confirming the `<Directory>`/`RewriteRule` block
   behaves as intended.
-- The `ProxyPass`/`ProxyPassReverse` directives are syntax-checked.
+- The `ProxyPass`/`ProxyPassReverse` directives are syntax-checked; no
+  end-to-end request through a running Apache reverse proxy has been tested.
 
 ## Using it
 

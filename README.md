@@ -132,6 +132,12 @@ written and assumed correct:
   its non-root, no-shell properties were confirmed by actually trying
   to break them, not just written into a comment.
 
+## Runtime validation
+
+The repository has not been deployed to a live cluster. Fake-client tests
+do not exercise API-server watches, leader election, or webhook admission
+over TLS.
+
 ## Quality gates
 
 Every PR must pass `go build`, `go vet`, `go test -race`, gofmt, staticcheck,
