@@ -1,8 +1,7 @@
 # Contributing
 
-This is a personal portfolio project, but it's built to real
-engineering standards and treats contributions the same way a
-production repo would.
+This project is built to real engineering standards and treats
+contributions the same way a production repo would.
 
 ## Before opening a PR
 

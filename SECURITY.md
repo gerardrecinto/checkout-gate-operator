@@ -3,10 +3,8 @@
 ## Reporting a vulnerability
 
 Open a [GitHub issue](https://github.com/gerardrecinto/checkout-gate-operator/issues)
-or reach out directly at gerardrecinto@gmail.com. This is a personal
-portfolio project, not a production system anyone depends on, so
-there's no formal disclosure embargo process, a plain issue is fine for
-anything found here.
+or reach out directly at gerardrecinto@gmail.com. There is no formal
+disclosure embargo process; a plain issue is fine for anything found here.
 
 ## What's actually scanned, and how often
 
