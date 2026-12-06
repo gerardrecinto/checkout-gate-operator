@@ -131,16 +131,12 @@ written and assumed correct:
 - The Docker image actually builds end to end (all three stages) and
   its non-root, no-shell properties were confirmed by actually trying
   to break them, not just written into a comment.
-- **Not verified**: a live end-to-end run, applying the CRD and a
-  target Deployment to a real cluster, watching the controller actually
-  reconcile, and confirming the webhook actually rejects a bad admission
-  request over live TLS. That needs a running cluster (kind, a real EKS
-  cluster) and cert-manager installed, out of scope for what this
-  session's local environment could stand up in the time available. The
-  fake-client tests cover the reconciler's logic; they don't prove the
-  informer/watch/leader-election machinery behaves identically against
-  a real API server, which is the honest gap between "unit tested" and
-  "live-cluster tested."
+
+## Runtime validation
+
+The repository has not been deployed to a live cluster. Fake-client tests
+do not exercise API-server watches, leader election, or webhook admission
+over TLS.
 
 ## Quality gates
 

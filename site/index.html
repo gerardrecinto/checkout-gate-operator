@@ -265,9 +265,9 @@ html.pl header,html.pl nav{backdrop-filter:blur(12px);-webkit-backdrop-filter:bl
               <li><b>Gitleaks, Trivy and CodeQL</b> scans; images signed with Cosign</li>
             </ul>
           </div>
-          <div class="card gaps reveal">
-            <h3>Not verified yet</h3>
-            <p>A full run on a live cluster: applying the CRD, watching the controller reconcile a real Deployment, and the webhook rejecting a bad request over live TLS. The fake-client tests cover the logic, not the informer, watch and leader-election behavior against a real API server.</p>
+          <div class="card reveal">
+            <h3>Live-cluster validation</h3>
+            <p>The repository has not been deployed to a live cluster. Fake-client tests do not cover API-server watches, leader election, or TLS admission-webhook behavior.</p>
           </div>
         </div>
         <div class="cta reveal" style="justify-content:flex-start;margin-top:2rem">
