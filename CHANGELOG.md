@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-25
+
+- Moved `examples/verdict-service` from Spring Boot 3.5.16 to 4.2.1. The old
+  version had 19 high and critical findings in Trivy, and Spring's fixes are
+  only in newer lines. CI now runs its tests, and Dependabot watches its Maven
+  dependencies.
+- Updated Vite for GHSA-p4f5-76q4-ffq7, which affects the dev server only.
+
 ## 2026-10-20
 
 - Fixed NaN and Inf Prometheus samples (no traffic, empty histogram) being

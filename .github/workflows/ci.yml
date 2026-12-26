@@ -37,6 +37,22 @@ jobs:
       - run: go run honnef.co/go/tools/cmd/staticcheck@v0.7.0 ./...
       - run: scripts/go-coverage-gate.sh
 
+  java-example:
+    name: Java example tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: examples/verdict-service
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+          cache-dependency-path: examples/verdict-service/pom.xml
+      - run: mvn -B -q verify
+
   frontend:
     name: Frontend build and type check
     runs-on: ubuntu-latest
@@ -111,7 +127,7 @@ jobs:
 
   image:
     name: Build, scan, sign
-    needs: [go, frontend, python, security]
+    needs: [go, java-example, frontend, python, security]
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
